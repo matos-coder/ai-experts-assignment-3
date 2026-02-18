@@ -62,3 +62,24 @@ Create `EXPLANATION.md` (max 250 words) containing:
 ## Submission
 
 - Submit a public GitHub repository URL containing your solution to the Google form link provided.
+
+---
+
+## Running Tests Locally
+1. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+
+2. Run tests:
+    ```bash
+    python -m pytest -v
+
+## Running Tests with Docker
+1. Build the image:
+    ```bash
+    docker build -t python-pytest-app .
+2. Run the image:
+    ```bash
+    docker run --rm python-pytest-app
+
+   
